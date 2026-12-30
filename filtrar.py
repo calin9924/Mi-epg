@@ -14,7 +14,7 @@ EPG_URLS = [
     gh + "davidmuma/EPG_dobleM/master/guiaiptv.xml",
     gh + "EPGgo/PlayTV/refs/heads/main/grupoiptvlatino.xml",
     p + "puticastillo.github." + "io/EPGCL/vilma/public/guia-de-programacion.xml",
-    gh + "matthuisman/i.mjh.nz/master/PlutoTV/all.xml",
+    gh + "matthuisman/i.mjh.nz/master/PlutoTV/all.xml.gz",
     epgsh + "epg_ripper_CL1.xml.gz",
     epgsh + "epg_ripper_ES1.xml.gz",
     epgsh + "epg_ripper_PA1.xml.gz",
