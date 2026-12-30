@@ -1,0 +1,35 @@
+name: Actualizar EPG Diario
+
+on:
+  schedule:
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar filtro EPG
+        env:
+          M3U_URL: ${{ secrets.M3U_URL }}
+        run: python filtrar.py
+
+      - name: Guardar EPG recortado
+        run: |
+          rm -f temp_epg
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add epg_recortado.xml.gz
+          git commit -m "Actualizacion automatica EPG" || echo "Sin cambios"
+          git push
