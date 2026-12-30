@@ -14,7 +14,7 @@ EPG_URLS = [
     gh + "davidmuma/EPG_dobleM/master/guiaiptv.xml",
     gh + "EPGgo/PlayTV/refs/heads/main/grupoiptvlatino.xml",
     p + "puticastillo.github." + "io/EPGCL/vilma/public/guia-de-programacion.xml",
-    gh + "matthuisman/i.mjh.nz/master/PlutoTV/ar.xml",
+    gh + "matthuisman/i.mjh.nz/master/PlutoTV/all.xml",
     epgsh + "epg_ripper_CL1.xml.gz",
     epgsh + "epg_ripper_ES1.xml.gz",
     epgsh + "epg_ripper_PA1.xml.gz",
@@ -28,11 +28,10 @@ EPG_URLS = [
     opn + "honduras.xml",
     opn + "panama1.xml",
     opn + "paraguay1.xml",
-    opn + "costarica1.xml",
     opn + "unitedkingdom.xml",
-    opn + "unitedstates5.xml.gz",
     epgsh + "epg_ripper_ALL_SOURCES1.xml.gz"
 ]
+
 TEMP_FILE = "temp_epg"
 OUTPUT_GZ = "epg_recortado.xml.gz"
 PAISES = {
