@@ -1,3 +1,4 @@
+
 import gzip, os, re, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
@@ -14,21 +15,23 @@ EPG_URLS = [
     gh + "davidmuma/EPG_dobleM/master/guiaiptv.xml",
     gh + "EPGgo/PlayTV/refs/heads/main/grupoiptvlatino.xml",
     p + "puticastillo.github." + "io/EPGCL/vilma/public/guia-de-programacion.xml",
-    gh + "matthuisman/i.mjh.nz/master/PlutoTV/all.xml.gz",
+    gh + "matthuisman/i.mjh.nz/master/PlutoTV/ar.xml",
     epgsh + "epg_ripper_CL1.xml.gz",
     epgsh + "epg_ripper_ES1.xml.gz",
     epgsh + "epg_ripper_PA1.xml.gz",
     epgsh + "epg_ripper_RAKUTEN1.xml.gz",
-    opn + "guatemala.xml",
-    opn + "mexico1.xml",
-    opn + "mexico2.xml",
-    opn + "chile1.xml",
-    opn + "chile2.xml",
-    opn + "elsalvador1.xml",
-    opn + "honduras.xml",
-    opn + "panama1.xml",
-    opn + "paraguay1.xml",
-    opn + "unitedkingdom.xml",
+    opn + "guatemala.xml.gz",
+    opn + "mexico.xml.gz",
+    opn + "chile.xml.gz",
+    opn + "spain.xml.gz",
+    opn + "elsalvador.xml.gz",
+    opn + "honduras.xml.gz",
+    opn + "argentina.xml.gz",
+    opn + "unitedstates.xml.gz",
+    opn + "panama.xml.gz",
+    opn + "peru.xml.gz",
+    opn + "paraguay.xml.gz",
+    opn + "unitedkingdom.xml.gz",
     epgsh + "epg_ripper_ALL_SOURCES1.xml.gz"
 ]
 
